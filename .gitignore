@@ -1,0 +1,14 @@
+# STM32CubeIDE 构建产物
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# 编辑器
+.vscode/
