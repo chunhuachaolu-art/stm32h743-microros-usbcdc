@@ -12,3 +12,6 @@ Release/
 
 # 编辑器
 .vscode/
+
+# 本地扫描工具状态
+.mimosa/
