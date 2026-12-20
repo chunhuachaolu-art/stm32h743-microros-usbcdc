@@ -28,3 +28,8 @@ catopr_uros/
 4. 应在 ~1 秒内看到 `data: N` 每秒 +1。
 
 详细步骤和坑 → [`docs/micro_ros_link.md`](docs/micro_ros_link.md)
+
+## 许可证
+
+- 自有代码（`Core/`、`USB_DEVICE/`、`.ld` 链接脚本、launch 配置与文档）以 MITNC-1.0（MIT + No Claude）发布，见 [`LICENSE`](LICENSE)。
+- `Drivers/`、`Middlewares/` 下的第三方组件（ST HAL、CMSIS、STM32 USB Device Library、FreeRTOS、micro-ROS）保持各自上游许可证（BSD-3-Clause / Apache-2.0 / MIT），不在根 LICENSE 覆盖范围内。
